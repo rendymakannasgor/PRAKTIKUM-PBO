@@ -27,11 +27,14 @@ javac TesJava.java
 java TesJava
 ```
 
-Untuk folder yang punya banyak class saling bergantung, kompilasi sekaligus:
+Untuk folder dengan banyak class yang saling bergantung, cukup kompilasi file yang punya `main` — `javac` akan ikut mengompilasi class lain yang dipakai:
 
 ```bash
-javac *.java
+javac Main.java
+java Main
 ```
+
+Hindari `javac *.java` jika di folder itu masih ada `tempCodeRunnerFile.java`, karena isinya bisa mendeklarasikan class yang sama dan membuat kompilasi bentrok.
 
 ## 📝 Catatan
 

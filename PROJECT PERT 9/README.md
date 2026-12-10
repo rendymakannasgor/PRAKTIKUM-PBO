@@ -116,9 +116,11 @@ static int bacaAngka(Scanner input, String teks, int min, int max) {
 
 ```bash
 cd "PROJECT PERT 9"
-javac *.java
+javac Main.java
 java Main
 ```
+
+Cukup kompilasi `Main.java`; `javac` otomatis ikut mengompilasi class lain yang dipakai. Jangan pakai `javac *.java` di folder ini karena `tempCodeRunnerFile.java` juga mendeklarasikan `public class Main`, sehingga kompilasi bentrok.
 
 ## ✅ Kesimpulan
 

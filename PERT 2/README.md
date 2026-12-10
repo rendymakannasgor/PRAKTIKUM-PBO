@@ -5,7 +5,7 @@ Pertemuan ini berisi tiga latihan: tes dasar Java, luas persegi panjang, dan lua
 ## 🎯 Tujuan Pembelajaran
 
 - Menampilkan output dan membaca versi Java yang dipakai.
-- Melakukan operasi matematika dasar (`*`, `+`, `/`).
+- Melakukan operasi matematika dasar dengan operator perkalian (`*`).
 - Menyimpan banyak data di array `String[]`.
 - Menelusuri array dengan perulangan `for`.
 - Menghitung luas bangun dengan input dari pengguna.

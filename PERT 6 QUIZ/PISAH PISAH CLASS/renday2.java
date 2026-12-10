@@ -59,3 +59,4 @@ public class renday2 {
         System.out.println("Total  = " + total);
         System.out.println("+Pajak = " + akhir);
     }
+}
