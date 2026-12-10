@@ -39,7 +39,7 @@ Hindari `javac *.java` jika di folder itu masih ada `tempCodeRunnerFile.java`, k
 ## 📝 Catatan
 
 - `tempCodeRunnerFile.java` adalah file sementara dari ekstensi Code Runner, bukan bagian dari tugas.
-- `PERT 6 QUIZ/QUIZ/Mahasiswa.java` masih berupa draft dan belum bisa dijalankan sampai `setNilaiUAS` dan `tampilkanData()` diselesaikan.
+- `PERT 6 QUIZ/QUIZ/Mahasiswa.java` adalah quiz yang belum selesai (kehabisan waktu) dan diunggah apa adanya, jadi belum bisa dijalankan sampai `setNilaiUAS` dan `tampilkanData()` diselesaikan.
 
 ---
 

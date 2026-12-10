@@ -71,7 +71,7 @@ switch (pilihan) {
 - Constructor biasanya bernama sama dengan class dan tidak punya return type.
 - `this` merujuk ke object saat ini.
 - Getter membaca nilai; setter mengubah nilai dan bisa memvalidasi.
-- `PERT 6 QUIZ/QUIZ/Mahasiswa.java` masih **draft**: `setNilaiUAS` belum menyimpan nilai dan `main` memanggil `tampilkanData()` yang belum didefinisikan.
+- `PERT 6 QUIZ/QUIZ/Mahasiswa.java` adalah **quiz yang belum selesai** karena kehabisan waktu, dan diunggah apa adanya sesuai arahan asisten: `setNilaiUAS` belum menyimpan nilai dan `main` memanggil `tampilkanData()` yang belum didefinisikan.
 - `soal1.java` (class `Buku`) sudah lengkap dan bisa dijalankan.
 
 ## 📂 File di Pertemuan Ini
@@ -82,8 +82,8 @@ switch (pilihan) {
 | `PISAH PISAH CLASS` | `Jadwal.java` | Mengelola hari, jam mulai, dan tambahan biaya. |
 | `PISAH PISAH CLASS` | `Penyewa.java` | Menyimpan nama, durasi, dan status member. |
 | `PISAH PISAH CLASS` | `renday2.java` | Main program sewa futsal. |
-| `QUIZ` | `Mahasiswa.java` | Draft class mahasiswa dengan getter/setter dan validasi. |
-| `QUIZ` | `main.java` | Main untuk `Mahasiswa` (belum lengkap). |
+| `QUIZ` | `Mahasiswa.java` | Quiz class mahasiswa dengan getter/setter dan validasi (belum selesai). |
+| `QUIZ` | `main.java` | Main untuk `Mahasiswa` (ikut belum selesai). |
 | `QUIZ` | `soal1.java` | Class `Buku` dan main untuk menampilkan data buku. |
 
 ## ▶️ Cara Menjalankan
@@ -104,7 +104,7 @@ javac soal1.java
 java soal1
 ```
 
-`Mahasiswa.java` + `main.java` belum bisa dijalankan sampai draft-nya diselesaikan.
+`Mahasiswa.java` + `main.java` adalah quiz yang belum selesai (kehabisan waktu saat praktikum) dan diunggah apa adanya, jadi belum bisa dijalankan. `soal1.java` tetap bisa dijalankan.
 
 ## ✅ Kesimpulan
 
