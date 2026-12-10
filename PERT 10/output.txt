@@ -1,0 +1,17 @@
+﻿Nama kucing sebelum diubah: Miko
+Nama kucing setelah diubah: Mimi
+
+=== Mimi ===
+Mimi sedang berjalan.
+Mimi sedang mengeong.
+Mimi berkembang biak dengan melahirkan.
+
+=== Bruno ===
+Bruno sedang berlari.
+Bruno sedang menggonggong.
+Bruno berkembang biak dengan melahirkan.
+
+=== Kiki ===
+Kiki sedang terbang.
+Kiki sedang berkicau.
+Kiki berkembang biak dengan bertelur.
